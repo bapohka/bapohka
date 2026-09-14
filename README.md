@@ -39,6 +39,12 @@ I like:
 
 # Proudest Projects
 
+<a href="gitlab.com/bapohka/tree-tabs-refreshed" target="_blank"><img align="left" height="80" src="https://addons.mozilla.org/static-server/img/addon-icons/default-64.png"></a>
+### [browser extension Tree Tabs Refreshed]([https://github.com/bapohka/telegram-chatbot-gemini](https://addons.mozilla.org/en-US/firefox/addon/tree-tabs-refreshed/), for FF, just for adding to your browser real vertical tabs experience.
+I used old extension, and fixed there all bugs I met there, added new features and all thanks to Claude help
+
+<hr>
+
 <a href="https://github.com/bapohka/telegram-chatbot-gemini" target="_blank"><img align="left" height="80" src="./assets/tgbot.jpg"></a>
 ### [Telegram bot](https://github.com/bapohka/telegram-chatbot-gemini), using Google Gemini api for answer questions
 My first bot, made using python, gemini api and telegram-bot library, without strict censorship in it
