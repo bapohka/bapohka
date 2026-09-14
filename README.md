@@ -40,8 +40,8 @@ I like:
 # Proudest Projects
 
 <a href="gitlab.com/bapohka/tree-tabs-refreshed" target="_blank"><img align="left" height="80" src="https://addons.mozilla.org/static-server/img/addon-icons/default-64.png"></a>
-### [browser extension Tree Tabs Refreshed]([https://github.com/bapohka/telegram-chatbot-gemini](https://addons.mozilla.org/en-US/firefox/addon/tree-tabs-refreshed/), for FF, just for adding to your browser real vertical tabs experience.
-I used old extension, and fixed there all bugs I met there, added new features and all thanks to Claude help
+### [FF Extension - Tree tabs Refreshed](https://addons.mozilla.org/en-US/firefox/addon/tree-tabs-refreshed/), just to add a real vertical tabs experience to your browser.
+I used an old extension and fixed all the bugs I encountered there, added new features, and all thanks to Claude's help
 
 <hr>
 
