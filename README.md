@@ -7,7 +7,9 @@
 
 **Senior QA Engineer** (in QA since **2013**) building quality from scratch across fintech/payments, high-load consumer apps, and backend APIs (iOS, Android, Web).
 
-Originally from **Odesa, Ukraine** 🇺🇦 · Lived in **Thailand** 🇹🇭 (2022–2025) · Based in **Örebro, Sweden** 🇸🇪 since September 2025.
+Originally from **Odesa, Ukraine** 🇺🇦 
+· Lived in **Thailand** 🇹🇭 (2022–2025) 
+· Based in **Örebro, Sweden** 🇸🇪 since September 2025.
 
 - 💳 **Fintech & Payments QA:** end-to-end transaction tracing (ISO 8583, clearing/reconciliation, QRPh, Stripe, Apple Pay, PayPal, Omise), PostgreSQL ledgers, Kafka & logs.
 - 🤖 **AI-Enabled QA & Automation:** Playwright, TypeScript/JavaScript, Kotlin, Python, MCP integrations, and agentic QA playbooks.
@@ -36,7 +38,7 @@ Interactive 3D star map of ~500 nearby stellar systems within 10 parsecs of the 
 
 <a href="https://apps.apple.com/ph/app/salmon/id6446115147" target="_blank"><img align="left" height="48" src="./assets/salmon.png" alt="Salmon"></a>
 
-### [Salmon](https://apps.apple.com/ph/app/salmon/id6446115147) *(Salmon Group Ltd, 2026)*
+### [Salmon](https://apps.apple.com/ph/app/salmon/id6446115147) *(Salmon Group Ltd)*
 Owned end-to-end QA for mobile banking and payment processing flows (card transactions, transfers, bill payments, QRPh) across iOS, Android, and backend microservices.
 
 <br clear="left"/>
@@ -58,7 +60,7 @@ Fast, ad-free file exchange service.
 <br clear="left"/>
 <hr>
 
-Also contributed to QA & payment systems at **[12Go Asia](https://12go.asia/)** (multi-modal travel booking & payments) and **KeepSolid** (VPN & B2B subscription billing).
+Also contributed to QA & payment systems at **[12Go Asia](https://12go.asia/)** (multi-modal travel booking & payments).
 
 ---
 
