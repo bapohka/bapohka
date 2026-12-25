@@ -5,7 +5,7 @@
 
 <img src="./assets/photo.jpg" align="right" height="160" alt="Sergii Safonov">
 
-**Senior QA Engineer** with **13+ years of experience** building quality from scratch across fintech/payments, high-load consumer apps, and backend APIs (iOS, Android, Web).
+**Senior QA Engineer** (in QA since **2013**) building quality from scratch across fintech/payments, high-load consumer apps, and backend APIs (iOS, Android, Web).
 
 Originally from **Odesa, Ukraine** 🇺🇦 · Lived in **Thailand** 🇹🇭 (2022–2025) · Based in **Örebro, Sweden** 🇸🇪 since September 2025.
 
@@ -34,10 +34,9 @@ Interactive 3D star map of ~500 nearby stellar systems within 10 parsecs of the 
 
 ## 💼 Selected Products I've Helped Ship
 
-<!-- Add Salmon logo when ready:
-<a href="https://salmon.ph/" target="_blank"><img align="left" height="48" src="./assets/salmon.png" alt="Salmon Group"></a>
--->
-### Salmon Group Ltd *(2026)*
+<a href="https://apps.apple.com/ph/app/salmon/id6446115147" target="_blank"><img align="left" height="48" src="./assets/salmon.png" alt="Salmon"></a>
+
+### [Salmon](https://apps.apple.com/ph/app/salmon/id6446115147) *(Salmon Group Ltd, 2026)*
 Owned end-to-end QA for mobile banking and payment processing flows (card transactions, transfers, bill payments, QRPh) across iOS, Android, and backend microservices.
 
 <br clear="left"/>
