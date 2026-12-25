@@ -22,8 +22,8 @@ Originally from **Odesa, Ukraine** 🇺🇦 · Lived in **Thailand** 🇹🇭 (2
 
 <a href="https://github.com/bapohka/TreeTab-voyager" target="_blank"><img align="left" height="64" src="./assets/treetab-voyager.svg" alt="TreeTab Voyager"></a>
 
-### [TreeTab Voyager](https://github.com/bapohka/TreeTab-voyager) — Ultra-Light Firefox Tree-Tabs Sidebar
-Clean-room Firefox WebExtension built with **zero runtime dependencies**, **zero polling**, and true `O(viewport)` virtual scrolling (~14–15 MB across 4 windows). Features real folders & groups, Multi-Account Containers, cross-window drag-and-drop & audio bar, crash-safe hibernation/backups, and offline zero-AI smart filing (`Alt+M`). *(Clean-room successor to my earlier [Tree Tabs Refreshed](https://addons.mozilla.org/en-US/firefox/addon/tree-tabs-refreshed/) fork.)*
+### [TreeTab Voyager](https://github.com/bapohka/TreeTab-voyager) · [Firefox Add-ons ↗](https://addons.mozilla.org/en-US/firefox/addon/treetab-voyager/)
+Clean-room Firefox WebExtension built with **zero runtime dependencies**, **zero polling**, and true `O(viewport)` virtual scrolling (~14–15 MB across 4 windows). Features real folders & groups, Multi-Account Containers, cross-window drag-and-drop & audio bar, crash-safe hibernation/backups, and offline zero-AI smart filing (`Alt+M`).
 
 <br clear="left"/>
 
